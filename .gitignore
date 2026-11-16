@@ -7,3 +7,8 @@ dist/
 
 # Type checker cache
 .mypy_cache/
+
+# Internal planning documents (kept local, not in the repository)
+REQUIREMENTS.md
+TECHNICAL_DESIGN.md
+IMPLEMENTATION_PLAN.md
