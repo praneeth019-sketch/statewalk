@@ -1,0 +1,29 @@
+[project]
+name = "statewalk"
+version = "0.1.0"
+description = "Durable, resumable, typed (Pydantic) state machines for Python."
+readme = "README.md"
+authors = [
+    { name = "Praneeth Reddy", email = "347529213+praneeth019-sketch@users.noreply.github.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.14.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
