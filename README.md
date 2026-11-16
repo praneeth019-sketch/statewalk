@@ -11,16 +11,16 @@ Status: version 0.1.0. Not published to PyPI. The API is 0.x with no stability p
 
 ## Install
 
-statewalk is not on PyPI. Install it with uv from the private repository. The repository URL is not decided yet, so replace `<PRIVATE_REPO_URL>` with the real URL:
+statewalk is not on PyPI. Install it with uv from the repository (private for now; anyone who installs it needs read access to `praneeth019-sketch/statewalk`):
 
 ```sh
-uv add "statewalk @ git+<PRIVATE_REPO_URL>"
+uv add "statewalk @ git+https://github.com/praneeth019-sketch/statewalk"
 ```
 
 The scaffold CLI needs PyYAML, which is an optional extra:
 
 ```sh
-uv add "statewalk[scaffold] @ git+<PRIVATE_REPO_URL>"
+uv add "statewalk[scaffold] @ git+https://github.com/praneeth019-sketch/statewalk"
 ```
 
 statewalk requires Python 3.10 or newer (`requires-python >= 3.10`). Version 0.1.0 is tested on Python 3.10 only. Newer Python versions are not verified.
