@@ -11,7 +11,7 @@ Status: version 0.1.0. Not published to PyPI. The API is 0.x with no stability p
 
 ## Install
 
-statewalk is not on PyPI. Install it with uv from the repository (private for now; anyone who installs it needs read access to `praneeth019-sketch/statewalk`):
+statewalk is not on PyPI. Install it with uv from the public repository:
 
 ```sh
 uv add "statewalk @ git+https://github.com/praneeth019-sketch/statewalk"
